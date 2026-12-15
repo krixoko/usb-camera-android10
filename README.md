@@ -11,7 +11,7 @@ Use this compatibility edition **only on Android 10** if [USB Video Camera](http
 3. Open **USB Camera · Android 10**. Connect the camera, choose this app when prompted and grant camera and USB access. You can try the demo first.
 4. If the camera still fails, open **More options → Check connection**. Review the report before sharing it with support. Do not post personal data or recordings in public.
 
-Package `com.alexoko.usbcameraandroid10`. Version 1.0.1 includes a labeled AliExpress affiliate banner. We may earn a commission on purchases. No in-app purchases or analytics. This APK receives no automatic Play updates. For updates use the same release page. To switch back, disconnect the camera and remove this compatibility edition or clear its USB defaults. Back up important recordings first.
+Package `com.alexoko.usbcameraandroid10`. Version 1.0.2 includes a labeled AliExpress affiliate banner. We may earn a commission on purchases. There are no in-app purchases. Firebase Analytics and Crashlytics stay off until you agree. To change your choice, open **More options → Usage statistics and crash reports**. This APK receives no automatic Play updates. For updates use the same release page. To switch back, disconnect the camera and remove this compatibility edition or clear its USB defaults. Back up important recordings first.
 
 ## Deutsch
 
@@ -22,15 +22,15 @@ Diese Ausgabe ist **nur für Android 10** gedacht, wenn [USB Video Camera](https
 3. Öffne **USB Camera · Android 10**, schließe die Kamera an und wähle diese App im USB-Dialog. Erlaube den Kamera- und USB-Zugriff. Zum Ausprobieren gibt es ein Demobild.
 4. Bei Problemen öffne **Mehr Optionen → Verbindung prüfen**. Prüfe den Diagnosebericht vor dem Versand an den Support. Bitte veröffentliche keine persönlichen Angaben oder Aufnahmen.
 
-Version 1.0.1 zeigt ein gekennzeichnetes AliExpress-Partnerbanner. Bei Käufen erhalten wir ggf. eine Provision. Keine In-App-Käufe oder Analysedienste. Updates erhältst du manuell über diese Seite. Für die Rückkehr zur regulären App trenne die Kamera und deinstalliere die Kompatibilitätsausgabe oder lösche deren USB-Standardzuordnung. Sichere wichtige Aufnahmen vorher.
+Version 1.0.2 zeigt ein gekennzeichnetes AliExpress-Partnerbanner. Bei Käufen erhalten wir ggf. eine Provision. Es gibt keine In-App-Käufe. Firebase Analytics und Crashlytics starten erst nach deiner Zustimmung. Ändere deine Wahl unter **Mehr Optionen → Nutzungsstatistik und Absturzberichte**. Updates erhältst du manuell über diese Seite. Für die Rückkehr zur regulären App trenne die Kamera und deinstalliere die Kompatibilitätsausgabe oder lösche deren USB-Standardzuordnung. Sichere wichtige Aufnahmen vorher.
 
-## Release 1.0.1 (2)
+## Release 1.0.2 (3)
 
-- APK size: 11,169,711 bytes
+- APK size: 12,012,000 bytes
 - Signing certificate SHA-256: `42f14151d937529a4484ec5bf30a62d2c7ca7a92581978b08cecccb197040e29`
-- APK SHA-256: `4dfe61032b3044fc1bfb2435359a25400a637bcb98d4dd2932a9c3500b523507`
-- The Android 10 emulator was used to test the update and the banner in demo mode. Physical camera compatibility is unconfirmed.
-- Update und Banner im Demomodus auf dem Android-10-Emulator geprüft. Der Test mit einer echten USB-Kamera steht aus.
+- APK SHA-256: `38fc6d88b7aefc329d9259225f8cfc2a04929b08d49aa053882ce3c36f5132dc`
+- The Android 10 emulator was used to test the update, consent choices and the affiliate banner. Physical camera compatibility is unconfirmed.
+- Update, Einwilligung und Partnerbanner auf dem Android-10-Emulator geprüft. Der Test mit einer echten USB-Kamera steht aus.
 
 ## Distribution
 
