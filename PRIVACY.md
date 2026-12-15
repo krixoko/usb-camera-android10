@@ -1,6 +1,6 @@
 # USB Camera · Android 10
 
-Applies to `com.alexoko.usbcameraandroid10`, versions 1.0.0–1.0.2, 15 December 2026. Contact / Kontakt kroxoko@gmail.com.
+Applies to `com.alexoko.usbcameraandroid10`, versions 1.0.0–1.0.3, 15 December 2026. Contact / Kontakt kroxoko@gmail.com.
 
 [English](#privacy) · [Deutsch](#datenschutz)
 
