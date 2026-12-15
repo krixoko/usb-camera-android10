@@ -11,7 +11,7 @@ Use this compatibility edition **only on Android 10** if [USB Video Camera](http
 3. Open **USB Camera · Android 10**. Connect the camera, choose this app when prompted and grant camera and USB access. You can try the demo first.
 4. If the camera still fails, open **More options → Check connection**. Review the report before sharing it with support. Do not post personal data or recordings in public.
 
-Package `com.alexoko.usbcameraandroid10`. No ads, purchases or analytics. This APK receives no automatic Play updates. For updates use the same release page. To switch back, disconnect the camera and remove this compatibility edition or clear its USB defaults. Back up important recordings first.
+Package `com.alexoko.usbcameraandroid10`. Version 1.0.1 includes a labeled AliExpress affiliate banner. We may earn a commission on purchases. No in-app purchases or analytics. This APK receives no automatic Play updates. For updates use the same release page. To switch back, disconnect the camera and remove this compatibility edition or clear its USB defaults. Back up important recordings first.
 
 ## Deutsch
 
@@ -22,15 +22,15 @@ Diese Ausgabe ist **nur für Android 10** gedacht, wenn [USB Video Camera](https
 3. Öffne **USB Camera · Android 10**, schließe die Kamera an und wähle diese App im USB-Dialog. Erlaube den Kamera- und USB-Zugriff. Zum Ausprobieren gibt es ein Demobild.
 4. Bei Problemen öffne **Mehr Optionen → Verbindung prüfen**. Prüfe den Diagnosebericht vor dem Versand an den Support. Bitte veröffentliche keine persönlichen Angaben oder Aufnahmen.
 
-Ohne Werbung, Käufe und Analysedienste. Updates erhältst du manuell über diese Seite. Für die Rückkehr zur regulären App trenne die Kamera und deinstalliere die Kompatibilitätsausgabe oder lösche deren USB-Standardzuordnung. Sichere wichtige Aufnahmen vorher.
+Version 1.0.1 zeigt ein gekennzeichnetes AliExpress-Partnerbanner. Bei Käufen erhalten wir ggf. eine Provision. Keine In-App-Käufe oder Analysedienste. Updates erhältst du manuell über diese Seite. Für die Rückkehr zur regulären App trenne die Kamera und deinstalliere die Kompatibilitätsausgabe oder lösche deren USB-Standardzuordnung. Sichere wichtige Aufnahmen vorher.
 
-## Release 1.0.0 (1)
+## Release 1.0.1 (2)
 
-- APK size: 11,163,146 bytes
+- APK size: 11,169,711 bytes
 - Signing certificate SHA-256: `42f14151d937529a4484ec5bf30a62d2c7ca7a92581978b08cecccb197040e29`
-- APK SHA-256: `b2d8b203eeb0cbab047137c97de4067429975c4e39ed0fd3d547601cbc66c892`
-- Tested with simulated USB events and demo captures on the Android 10 emulator. Physical camera compatibility is unconfirmed.
-- Auf dem Android-10-Emulator mit simulierten USB-Ereignissen und Demoaufnahmen getestet. Der Test mit einer echten USB-Kamera steht aus.
+- APK SHA-256: `4dfe61032b3044fc1bfb2435359a25400a637bcb98d4dd2932a9c3500b523507`
+- The Android 10 emulator was used to test the update and the banner in demo mode. Physical camera compatibility is unconfirmed.
+- Update und Banner im Demomodus auf dem Android-10-Emulator geprüft. Der Test mit einer echten USB-Kamera steht aus.
 
 ## Distribution
 
