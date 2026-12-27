@@ -1,6 +1,6 @@
 # USB Camera · Android 10
 
-Applies to `com.alexoko.usbcameraandroid10`, versions 1.0.0–1.0.7, 22 December 2026. Privacy / Datenschutz [privacy@ringpapers.com](mailto:privacy@ringpapers.com) · Support [support@ringpapers.com](mailto:support@ringpapers.com)
+Applies to `com.alexoko.usbcameraandroid10`, versions 1.0.0–1.0.8, 27 December 2026. Privacy / Datenschutz [privacy@ringpapers.com](mailto:privacy@ringpapers.com) · Support [support@ringpapers.com](mailto:support@ringpapers.com)
 
 [English](#privacy) · [Deutsch](#datenschutz) · [Legal notice / Impressum](#legal-notice--impressum)
 
